@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Tech Innovators | Digital Solutions</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">
+      <div class="logo-icon">TI</div>
+      <div>
+        <h2>Tech<span>Innovators</span></h2>
+        <small>Simple • Clean • Professional</small>
+      </div>
+    </div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <p class="tagline">Welcome to Tech Innovators</p>
+
+      <h1>We Build Beautiful Websites & Smart Business Systems</h1>
+
+      <p>
+        We create simple and useful digital solutions for students, businesses
+        and communities. From websites to systems, we help you move forward
+        with technology.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#services" class="btn primary">View Services</a>
+        <a href="#contact" class="btn secondary">Contact Us</a>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <h2>Make Your Dreams Come To Reality</h2>
+      <p>Creative ideas. Smart technology. Real solutions.</p>
+      <button onclick="showMessage()">Click Me</button>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section about">
+    <div class="section-title">
+      <p>About Us</p>
+      <h2>Who We Are</h2>
+    </div>
+
+    <div class="about-content">
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80" alt="Business team working">
+      </div>
+
+      <div class="about-text">
+        <h3>We help people and businesses grow using technology.</h3>
+        <p>
+          Tech Innovators provides professional web design, system development
+          and tech support services. Our mission is to make digital tools simple,
+          affordable and useful for everyone.
+        </p>
+
+        <ul>
+          <li>✔ Modern website design</li>
+          <li>✔ Business and school systems</li>
+          <li>✔ Computer and software support</li>
+          <li>✔ Friendly customer support</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section services">
+    <div class="section-title">
+      <p>Our Services</p>
+      <h2>What We Offer</h2>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80" alt="Web design">
+        <div class="card-body">
+          <h3>Web Design</h3>
+          <p>
+            We design beautiful and responsive websites for businesses,
+            schools and personal brands.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=900&q=80" alt="System development">
+        <div class="card-body">
+          <h3>System Development</h3>
+          <p>
+            We build systems for schools, businesses, churches and organizations.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80" alt="Tech support">
+        <div class="card-body">
+          <h3>Tech Support</h3>
+          <p>
+            We help solve computer problems, software issues and basic ICT challenges.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section projects">
+    <div class="section-title">
+      <p>Our Work</p>
+      <h2>Project Ideas We Can Build</h2>
+    </div>
+
+    <div class="project-grid">
+      <div class="project-box">
+        <h3>Attendance System</h3>
+        <p>For schools, colleges and training centers.</p>
+      </div>
+
+      <div class="project-box">
+        <h3>Business Website</h3>
+        <p>For shops, companies, churches and personal brands.</p>
+      </div>
+
+      <div class="project-box">
+        <h3>Inventory System</h3>
+        <p>For businesses that manage stock and products.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BANNER -->
+  <section class="banner">
+    <h2>Ready to take your business online?</h2>
+    <p>Let us help you create a professional digital presence.</p>
+    <a href="https://wa.me/260770078003" target="_blank" class="btn primary">Chat on WhatsApp</a>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <div class="section-title">
+      <p>Contact Us</p>
+      <h2>Let’s Work Together</h2>
+    </div>
+
+    <div class="contact-box">
+      <div class="contact-info">
+        <h3>Get in Touch</h3>
+        <p><strong>Email:</strong> isaacsha804@gmail.com</p>
+        <p><strong>Phone:</strong> +260 770078003</p>
+        <p><strong>Location:</strong> Lusaka, Zambia</p>
+
+        <a href="https://wa.me/260770078003" target="_blank" class="whatsapp-btn">
+          Message Us on WhatsApp
+        </a>
+      </div>
+
+      <form onsubmit="sendMessage(event)">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a href="https://wa.me/260770078003" target="_blank" class="floating-whatsapp">
+    WhatsApp
+  </a>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 ShanziTech. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
